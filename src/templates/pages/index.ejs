@@ -1,7 +1,7 @@
 <% var
 pageId = "setup";
 %>
-<% include ../_partial/_header %>
+<%- include('../_partial/_header') %>
 <section class="setup">
   <div class="setup-inner">
     <header class="setup-header">
@@ -27,7 +27,7 @@ pageId = "setup";
     </div>
     <footer class="setup-footer">
       <div class="setup-footer-logo">
-        <a href="https://kitekure.sanographix.net/" target="_blank" rel="noopener"><% include ../_partial/_logo %></a>
+        <a href="https://kitekure.sanographix.net/" target="_blank" rel="noopener"><%- include('../_partial/_logo') %></a>
       </div>
       <address class="setup-footer-address">
         <a href="https://sanographix.net/" target="_blank" rel="noopener">Template designed by sanographix</a>
@@ -39,4 +39,4 @@ pageId = "setup";
 <script>
   document.querySelector('.js-url').textContent = location.origin;
 </script>
-<% include ../_partial/_footer %>
+<%- include('../_partial/_footer') %>
